@@ -1,0 +1,20 @@
+{
+  "status": "ok",
+  "catalog": 9451,
+  "existing": 9450,
+  "pruned": 101,
+  "seeded": 0,
+  "due": 9106,
+  "checked": 499,
+  "unchanged": 16,
+  "baselined": 0,
+  "deferred_model": 463,
+  "attempted": 20,
+  "updated": 20,
+  "failed": 1,
+  "error_codes": [
+    "github_readme_http_451"
+  ],
+  "model": "openprojecttrace-summary",
+  "blocked_until": null
+}
