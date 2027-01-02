@@ -1,0 +1,21 @@
+{
+  "status": "ok",
+  "catalog": 9599,
+  "existing": 9592,
+  "pruned": 103,
+  "seeded": 0,
+  "due": 9286,
+  "checked": 500,
+  "unchanged": 10,
+  "baselined": 0,
+  "deferred_model": 470,
+  "attempted": 20,
+  "updated": 5,
+  "failed": 15,
+  "error_codes": [
+    "http_503",
+    "network_error"
+  ],
+  "model": "openprojecttrace-summary",
+  "blocked_until": null
+}
